@@ -60,7 +60,7 @@ Develop an interactive Sales & Finance Analytics Dashboard that delivers insight
 
 ## 📊 Key Insights & Findings
 
-*   🚀 **Revenue Growth:** Sales jumped from $87.5M in 2019 to $598.9M in 2021, representing a massive **304% growth**.
+*   🚀 **Revenue Growth:** Sales jumped from $87.5M in 2019 to $598.9M in 2021, representing a massive **584% growth**.
 *   🏆 **Top Products:** Flagship items like the *AQ Electron 4 3600* drove major sales volume.
 *   🌍 **Top Markets:** India led the market with **$161.3M** in sales, followed closely by the USA, South Korea, UK, and Canada.
 *   🛒 **Division Analysis:** The PC division saw a **4x growth** from 2020 to 2021, while peripherals grew by **321%**.
